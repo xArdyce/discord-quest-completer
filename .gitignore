@@ -1,0 +1,7 @@
+node_modules/
+dist/
+dist-standalone/
+discord-quest-completer-windows-x64.zip
+src-tauri/target/
+dummy-runner/target/
+src-tauri/resources/*.exe
